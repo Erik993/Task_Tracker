@@ -1,0 +1,1 @@
+//editor.inlineSuggest.enabled  = false or true to see code recomendation snippets
