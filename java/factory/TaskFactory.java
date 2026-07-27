@@ -1,15 +1,21 @@
-package java.factory;
-import java.model.Task;
+package tasktracker.factory;
+
+import tasktracker.model.Task;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
 public class TaskFactory {
-    public Task createTask(String title, String description) {
-        Task task = new Task();
+
+    public TaskFactory(){}
+
+    public Task createTask(Task task, String title, String description, LocalDateTime date) {
+
+        //validate input before creating an object
+
         task.setId(UUID.randomUUID());
         task.setTitle(title);
         task.setDescription(description);
-        task.setDueDate(null);
+        task.setDueDate(date);
         task.setCreatedAt(LocalDateTime.now());
         task.setUpdatedAt(LocalDateTime.now());
         task.setStatus(Task.Status.PENDING);

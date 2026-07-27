@@ -1,4 +1,4 @@
-package java.model;
+package tasktracker.model;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
@@ -6,13 +6,13 @@ import java.util.UUID;
 
 // No any logic in this class, just a data model for Task entity
 public class Task {
-    public UUID id;
-    public String title;
-    public String description;
-    public LocalDateTime dueDate;
-    public LocalDateTime createdAt;
-    public LocalDateTime updatedAt;
-    public Status status;
+    private UUID id;
+    private String title;
+    private String description;
+    private LocalDateTime dueDate;
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
+    private Status status;
 
     public enum Status {
         PENDING,
